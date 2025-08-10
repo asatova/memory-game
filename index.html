@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Card Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="header">
+    <button class="start-btn" onclick="startGame()">Start</button>
+    <div class="stats">
+        <div>moves: <span id="moves">0</span></div>
+        <div>time: <span id="time">0</span> sec</div>
+    </div>
+</div>
+
+<div class="game-board" id="gameBoard"></div>
+
+<div class="victory-message" id="victoryMessage">
+    🎉 Congratulations! 🎉<br>
+    <span id="finalStats"></span>
+</div>
+
+
+
+<script src="app.js"></script>
+</body>
+</html>
